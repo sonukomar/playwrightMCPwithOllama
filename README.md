@@ -15,6 +15,7 @@ MCP Client is a TypeScript/React application that:
 ## Tech Stack
 
 ### Backend
+
 - **Node.js** with Express.js for the REST API
 - **TypeScript** for type-safe development
 - **@modelcontextprotocol/sdk** for MCP protocol implementation
@@ -22,6 +23,7 @@ MCP Client is a TypeScript/React application that:
 - **Playwright MCP** for browser automation capabilities
 
 ### Frontend
+
 - **React** with TypeScript
 - **Tailwind CSS** for styling
 - **PostCSS** for CSS processing
@@ -155,6 +157,7 @@ npm run dev:server
 ```
 
 Then use the interactive CLI to:
+
 - Query the AI model
 - List available tools
 - Execute tools through the MCP protocol
@@ -162,6 +165,7 @@ Then use the interactive CLI to:
 ## API Endpoints
 
 ### Chat Endpoint
+
 **POST** `/api/chat`
 
 Send a message and get an AI response with tool execution:
@@ -174,11 +178,13 @@ Send a message and get an AI response with tool execution:
 ```
 
 ### Health Check
+
 **GET** `/api/health`
 
 Check server and MCP connection status
 
 ### Tools Endpoint
+
 **GET** `/api/tools`
 
 List all available tools from connected MCP servers
@@ -186,24 +192,29 @@ List all available tools from connected MCP servers
 ## Features
 
 ### Multi-Provider LLM Support
+
 - **Ollama**: Local, privacy-focused LLM inference
 - **OpenAI**: GPT models with API key
 - **Claude**: Anthropic's Claude models
 - **Hexaware**: Custom provider option
 
 ### Tool Execution
+
 - Discover available tools from MCP servers
 - Execute tools through natural language
 - View tool results in the chat interface
 
 ### Browser Automation
+
 - Playwright MCP integration for web automation
 - Browser testing and interaction capabilities
 
 ## Configuration
 
 ### opencode.json
+
 The `opencode.json` file configures:
+
 - MCP server connections
 - Available tools and agents
 - Tool permissions and mapping
@@ -225,16 +236,16 @@ The `opencode.json` file configures:
 
 ## Scripts
 
-| Script | Description |
-|--------|-------------|
-| `npm run build` | Build both backend and frontend |
-| `npm run build:server` | Build backend only |
-| `npm run build:ui` | Build frontend only |
-| `npm start` | Start production server |
-| `npm run dev:server` | Start backend in development mode |
-| `npm run dev:ui` | Start frontend in development mode |
-| `npm run dev` | Start both in development mode |
-| `npm run install-ui` | Install frontend dependencies |
+| Script                 | Description                        |
+| ---------------------- | ---------------------------------- |
+| `npm run build`        | Build both backend and frontend    |
+| `npm run build:server` | Build backend only                 |
+| `npm run build:ui`     | Build frontend only                |
+| `npm start`            | Start production server            |
+| `npm run dev:server`   | Start backend in development mode  |
+| `npm run dev:ui`       | Start frontend in development mode |
+| `npm run dev`          | Start both in development mode     |
+| `npm run install-ui`   | Install frontend dependencies      |
 
 ## Testing
 
@@ -261,28 +272,31 @@ Test files are located in the `build/tests/` directory.
 
 ## Environment Variables Reference
 
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `OLLAMA_BASE_URL` | `http://localhost:11434` | Ollama server URL |
-| `LLM_PROVIDER` | `ollama` | Active LLM provider |
-| `MCP_SERVER_PATH` | `./server.py` | Path to MCP server |
-| `MCP_USE_STDIO` | `false` | Use stdio transport for MCP |
-| `OPENAI_API_KEY` | - | OpenAI API key |
-| `CLAUDE_API_KEY` | - | Claude API key |
+| Variable          | Default                  | Description                 |
+| ----------------- | ------------------------ | --------------------------- |
+| `OLLAMA_BASE_URL` | `http://localhost:11434` | Ollama server URL           |
+| `LLM_PROVIDER`    | `ollama`                 | Active LLM provider         |
+| `MCP_SERVER_PATH` | `./server.py`            | Path to MCP server          |
+| `MCP_USE_STDIO`   | `false`                  | Use stdio transport for MCP |
+| `OPENAI_API_KEY`  | -                        | OpenAI API key              |
+| `CLAUDE_API_KEY`  | -                        | Claude API key              |
 
 ## Troubleshooting
 
 ### Ollama Connection Issues
+
 - Ensure Ollama is running: `ollama serve`
 - Check `OLLAMA_BASE_URL` in `.env`
 - Verify model is pulled: `ollama pull llama3.2:3b`
 
 ### MCP Server Connection
+
 - Verify MCP_SERVER_PATH points to correct server
 - Check server permissions and executability
 - Review console logs for specific error messages
 
 ### Frontend Build Issues
+
 - Clear `node_modules`: `rm -rf node_modules ui/node_modules`
 - Reinstall: `npm install && npm run install-ui`
 - Clear build cache: `rm -rf build ui/build`
@@ -298,4 +312,5 @@ Sonu Kumar
 ---
 
 For more information, refer to the [Model Context Protocol documentation](https://modelcontextprotocol.io/).
+
 # playwrightMCPwithOllama
